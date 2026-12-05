@@ -1,6 +1,6 @@
 # Projet Outils Mathématiques : Transformée de Fourier discrète (TFD/FFT)
 
-Projet réalisé en binôme dans le cadre du cours **Outils Mathématiques** (Licence 3 Mathématiques-Informatique, Université Bourgogne Europe, Dijon).
+Projet réalisé en binôme dans le cadre du cours **Outils Mathématiques** (Licence 3 Informatique, Université Bourgogne Europe, Dijon).
 
 Implémentation en Python pur, sans NumPy ni SciPy, de la transformée de Fourier discrète en 1D et 2D :
 
